@@ -1,0 +1,28 @@
+SmartLostAndFound/
+│
+├── src/
+│   ├── App.java
+│   │
+│   ├── model/
+│   │   ├── Item.java
+│   │   ├── LostReport.java
+│   │   ├── FoundReport.java
+│   │   ├── Claim.java
+│   │   ├── ItemType.java
+│   │   └── ItemStatus.java
+│   │
+│   ├── logic/
+│   │   ├── ItemManager.java
+│   │   └── ItemMatcher.java
+│   │
+│   ├── storage/
+│   │   └── FileStorage.java
+│   │
+│   └── ui/
+│       └── MainFrame.java
+│
+├── data/
+│   ├── items.txt
+│   └── claims.txt
+│
+└── run.bat

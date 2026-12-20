@@ -1,0 +1,12 @@
+Personal Expense Tracker GUI is running at: http://localhost:8080
+[Java Backend] filterExpenses(date=All, category=All) -> count=1, calculateTotalAmount()=1000.00, getAverageDailySpending()=1000.00
+[Java Backend] deleteExpense(1) -> true
+[Java Backend] filterExpenses(date=All, category=All) -> count=0, calculateTotalAmount()=0.00, getAverageDailySpending()=0.00
+[Java Backend] addExpense() -> Added ID #2 (2026-12-10, Food, lunch, 1200.0)
+[Java Backend] filterExpenses(date=All, category=All) -> count=1, calculateTotalAmount()=1200.00, getAverageDailySpending()=1200.00
+[Java Backend] filterExpenses(date=All, category=All) -> count=1, calculateTotalAmount()=1200.00, getAverageDailySpending()=1200.00
+[Java Backend] addExpense() -> Added ID #3 (2026-12-10, Shopping, trens, 300.0)
+[Java Backend] filterExpenses(date=All, category=All) -> count=2, calculateTotalAmount()=1500.00, getAverageDailySpending()=1500.00
+[Java Backend] filterExpenses(date=All, category=All) -> count=2, calculateTotalAmount()=1500.00, getAverageDailySpending()=1500.00
+[Java Backend] addExpense() -> Added ID #4 (2026-12-10, Health, hospital, 1000.0)
+[Java Backend] filterExpenses(date=All, category=All) -> count=3, calculateTotalAmount()=2500.00, getAverageDailySpending()=2500.00
